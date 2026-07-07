@@ -1,0 +1,87 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1 0 auto;
+}
+
+/* ---------- Banner ---------- */
+.banner-slide {
+  position: relative;
+  height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f9b8e 0%, #1abc9c 45%, #35d0b3 100%);
+}
+
+.banner-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(120deg, rgba(255,255,255,0.10) 0%, transparent 40%),
+    linear-gradient(-60deg, rgba(0,0,0,0.08) 0%, transparent 45%),
+    linear-gradient(45deg, rgba(255,255,255,0.08) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255,255,255,0.08) 25%, transparent 25%);
+  background-size: 100% 100%, 100% 100%, 90px 90px, 90px 90px;
+  opacity: 0.9;
+}
+
+.banner-text {
+  position: relative;
+  z-index: 2;
+}
+
+.banner-text h1 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.banner-text p {
+  font-size: 1.05rem;
+  opacity: 0.92;
+}
+
+/* ---------- Content ---------- */
+.status-badge {
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-active {
+  background-color: #e6f7f1;
+  color: #128a5e;
+}
+
+.status-inactive {
+  background-color: #fdecec;
+  color: #c0392b;
+}
+
+/* ---------- Footer ---------- */
+.app-footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  padding: 1rem 0;
+  text-align: center;
+  color: #495057;
+  font-size: 0.95rem;
+}
