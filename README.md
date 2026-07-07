@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Bài tập React + API (Header / Banner / Content / Footer)
 
 Ứng dụng React (Vite) đáp ứng đúng yêu cầu đề bài:
@@ -48,3 +49,6 @@ vite.config.js
   `Content.jsx` bằng `axios.get(url).then(res => res.data)`.
 - Muốn đổi nguồn dữ liệu: chỉ cần sửa URL trong `Content.jsx`.
 - Màu sắc / gradient của Banner nằm trong `src/index.css` (class `.banner-slide`).
+=======
+# react_and_API
+>>>>>>> 5b75923fb44fe62c129d93b60fda4d3ea38fecc4
